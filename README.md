@@ -73,3 +73,14 @@ and its own test suite before submission.
 - [L082-cidr](leaves/L082-cidr/)
 - [L086-hashes](leaves/L086-hashes/)
 - [L095-annotations](leaves/L095-annotations/)
+
+## Submission status (2026-12-15)
+
+Wave 2 of the campaign opened 2026-12-15. By then most wave-2 leaves had already
+landed to other participants (first valid build wins each leaf), including
+L035-type-check, L038-arith, L036-interpolation and L018-ref-heads. Submitted from
+this collection: L019-virtual-docs and L033-recursion — both refused as
+`not_reproduced` because the campaign head already passed their hidden cases.
+L021-not, L022-some and L023-in remain queued pending check allowance
+(refills 2026-12-16). Wave 3/4 leaves await their waves being posted.
+Points credited so far: 0.
