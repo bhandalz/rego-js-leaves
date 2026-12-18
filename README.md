@@ -89,3 +89,10 @@ head its remaining cases are already answered by landed core leaves
 (the desk reports no eligible/open wave-2 leaves). Wave 3/4 leaves still
 await their waves being posted (deadline 2026-12-18 12:00 UTC).
 Points credited so far: 0.
+
+Update 2026-12-19: the 11 December round closed at 0 points — waves 3 and 4
+were never posted before its deadline. A new round (desk-spec-rego-20261218,
+$250 over 50 places, deadline 2026-12-25 12:00 UTC) opened 18 December on the
+same campaign and head; we are entered. Waves 1-2 are fully landed and no
+leaf is currently eligible; the 33 built wave-3/4 leaves (94 potential
+points) will be submitted in points order as soon as those waves post.
